@@ -16,3 +16,12 @@ src属性は画像をこの要素に取り込むためのものであるので�
 `<img :src="image /"`の最後の`/`は終了タグを表しているぽい。別になくても良いぽいので付けてない。
 
 `<a>`は anchor の略
+
+### Lesson 3. Conditional Rendering
+> An element with this directive on it will always be present in our DOM, but it will only be visible on the page if its condition is met. It will conditionally add or remove the CSS property display: none to the element.
+This method is more performant than inserting and removing an element over and over with v-if / v-else.
+
+`v-show`をもつ要素は常にDOMに存在するが、条件が満たされた場合にのみページに表示されます。表示されていなくても、CSSプロパティは`display: none `の状態で残っている。  
+`v-if` / `v-else`よりもパフォーマンスは高いらしい。表示速度とかが早いんだと思う。
+
+### Lesson 4. 
