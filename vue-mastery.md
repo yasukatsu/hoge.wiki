@@ -28,3 +28,12 @@ This method is more performant than inserting and removing an element over and o
 > When using `v-for` it is recommended to give each rendered element its own unique key.
 
 `v-for`を使用する場合、レンダリングされた各要素に独自の一意のキーを与えることを推奨しているらしい。`:key="hoge.Id"`的な。
+
+### Lesson 5. Event Handling
+> We’ll use the `v-on` directive again, but this time we’ll use its shorthand `@` and listen for a mouseover event.
+
+`v-on`ディレクティブは`@`と省略して書ける。
+
+> Instead of writing out an anonymous function like `updateProduct: function(variantImage)`, we can use the ES6 shorthand and just say `updateProduct(variantImage)`. These are equivalent ways of saying the same thing.
+
+`updateProduct: function(variantImage)`は`updateProduct(variantImage)`というふうに省略して書ける。
