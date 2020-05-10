@@ -24,4 +24,7 @@ This method is more performant than inserting and removing an element over and o
 `v-show`をもつ要素は常にDOMに存在するが、条件が満たされた場合にのみページに表示されます。表示されていなくても、CSSプロパティは`display: none `の状態で残っている。  
 `v-if` / `v-else`よりもパフォーマンスは高いらしい。表示速度とかが早いんだと思う。
 
-### Lesson 4. 
+### Lesson 4. List Rendering
+> When using `v-for` it is recommended to give each rendered element its own unique key.
+
+`v-for`を使用する場合、レンダリングされた各要素に独自の一意のキーを与えることを推奨しているらしい。`:key="hoge.Id"`的な。
