@@ -37,3 +37,15 @@ This method is more performant than inserting and removing an element over and o
 > Instead of writing out an anonymous function like `updateProduct: function(variantImage)`, we can use the ES6 shorthand and just say `updateProduct(variantImage)`. These are equivalent ways of saying the same thing.
 
 `updateProduct: function(variantImage)`は`updateProduct(variantImage)`というふうに省略して書ける。
+
+### Lesson 6. Class & Style Binding
+Style Binding はこのような書き方になる。`:style="{ backgroundColor: variant.variantColor }"`  
+cssなら`background-color`のところが`backgroundColor`になっているところを見るとキャメルケースに変更してかけば良いのか・・・？  
+
+> You can bind an entire class object or array of classes to an element.
+
+クラスオブジェクト全体またはクラスの配列を要素にバインドすることもできる。
+```
+<div :class="classObject"></div>
+<div :class="[acctiveClass, errorClass]"></div>
+```
