@@ -49,3 +49,7 @@ cssなら`background-color`のところが`backgroundColor`になっていると
 <div :class="classObject"></div>
 <div :class="[acctiveClass, errorClass]"></div>
 ```
+
+### Lesson 5. Computed Properties
+Computed properties はキャッシュされるため、アクセスするたびに再実行する必要のない操作では、非常に効率的。
+アクションメソッドを逐一実行しなくても良い処理は`computed:`を活用した方が良さげ。
