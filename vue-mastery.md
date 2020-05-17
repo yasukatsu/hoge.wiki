@@ -50,6 +50,55 @@ cssなら`background-color`のところが`backgroundColor`になっていると
 <div :class="[acctiveClass, errorClass]"></div>
 ```
 
-### Lesson 5. Computed Properties
+### Lesson 7. Computed Properties
 Computed properties はキャッシュされるため、アクセスするたびに再実行する必要のない操作では、非常に効率的。
 アクションメソッドを逐一実行しなくても良い処理は`computed:`を活用した方が良さげ。
+
+### Lesson 8. Components
+- > a component’s template can only return one element.  
+
+コンポーネントのテンプレートが返すことのできる要素は1つだけ。  
+So this will work, since it’s only one element:
+```
+Vue.component('product', {
+    template: `<h1>Single element</h1>`
+})
+```
+But this won’t work, since it’s two sibling elements:
+```
+Vue.component('product', {
+    template: `
+        <h1>Single element</h1>
+        <h2>Not anymore ...</h2>
+    `
+})
+```
+
+- component化するすることによって、componentが再利用されることが予想される。なので、コンポーネントごとにデータの個別のインスタンスが作成されるようにする必要があるため、`data()`を関数にする必要があった。
+
+- 親インスタンス（ルートインスタンス）から子インスタンス（コンポーネントとか？）に情報を渡すときに`props`を使う。
+```
+Vue.component('product', {
+    props: {
+        premium: {
+            type: Boolean,
+            required: true
+        }
+    },
+    // ... template, data, etc.. 
+})
+
+var app = new Vue({
+    el: '#app',
+    data: {
+        premium: true
+    }
+})
+```
+```
+// in template below
+<p>User is premium : {{ premium }}</p>
+ -> User is premium : true
+```
+`prop`は*custom attribute*ともいうらしい。  
+**Good to Know**: You should not mutate props inside your child components.
