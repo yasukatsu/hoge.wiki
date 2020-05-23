@@ -102,3 +102,26 @@ var app = new Vue({
 ```
 `prop`は*custom attribute*ともいうらしい。  
 **Good to Know**: You should not mutate props inside your child components.
+
+### Lesson 9. Communicating Events
+- > A component can let its parent know that an event has happened with $emit
+
+コンポーネントは`$emit`でイベントが発生したことを親に知らせることができる。
+
+- > A component can use an event handler with the `v-on` directive ( `@` for short) to listen for an event emission, which can trigger a method on the parent
+
+`v-on`で`$emit`をリッスンして、それをトリガーにして親のメソッドを呼ぶ。
+
+- > A component can `$emit` data along with the announcement that an event has occurred
+
+コンポーネントは、イベントが発生したというアナウンスと共にデータを渡すことができる。  
+`this.$emit('add-to-cart', this.variants[this.selectedVariant].variantId)`
+
+- > A parent can use data emitted from its child  
+
+```
+        // id === this.variants[this.selectedVariant].variantId
+        addToCart(id) {
+            this.cart.push(id)
+        },
+```
