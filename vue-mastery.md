@@ -125,3 +125,8 @@ var app = new Vue({
             this.cart.push(id)
         },
 ```
+
+### Lesson 10. Forms
+- > `.prevent` is used to prevent the submit event from reloading our page.
+
+`.prevent` = submitイベントが発生したときにページの再ロードを防ぐためのイベント修飾子
