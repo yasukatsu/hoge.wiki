@@ -130,3 +130,8 @@ var app = new Vue({
 - > `.prevent` is used to prevent the submit event from reloading our page.
 
 `.prevent` = submitイベントが発生したときにページの再ロードを防ぐためのイベント修飾子
+
+- `v-if="!reviews.length"`この書き方でreviewsの中身は空という意味になる。
+```
+<p v-if="!reviews.length">There are no reviews yet.</p> -> 空だったらThere are no reviews yet.が表示される。
+```
