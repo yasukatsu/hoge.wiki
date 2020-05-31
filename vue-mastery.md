@@ -135,3 +135,10 @@ var app = new Vue({
 ```
 <p v-if="!reviews.length">There are no reviews yet.</p> -> 空だったらThere are no reviews yet.が表示される。
 ```
+
+- cssで属性を指定する方法
+```.css
+input[type=radio] {
+   ...
+}
+```
